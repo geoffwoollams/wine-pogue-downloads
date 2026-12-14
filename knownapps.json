@@ -1,0 +1,399 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "id": "gauntlet-2",
+      "title": "Gauntlet II",
+      "kind": "dos",
+      "exe": "gauntlet.exe",
+      "sha256": [
+        "7ae89d024ad9b69e6cb364a5b59f04af63e69421bde1fe800b82bc13fdd8e7c5"
+      ],
+      "icon": {
+        "file": "art/gauntlet-ii.png",
+        "sha256": "57184b0c090e12bc664334ac22a1b54197c713c054dee8f83d719ccf3c37f026",
+        "background": "#000000"
+      }
+    },
+    {
+      "id": "commander-keen-1",
+      "title": "Commander Keen 1: Marooned on Mars",
+      "kind": "dos",
+      "exe": "KEEN1.EXE",
+      "sha256": [
+        "8b3f829f7eeab18a7fbf9d539967e9ae9c856258aa78efc0531fa922df71c4a2"
+      ],
+      "icon": {
+        "file": "art/commander-keen-1.png",
+        "sha256": "86f8cc6561178fb79dd4b340edf76d35a97eaff3d1d7da2637540eb882b9bb12",
+        "background": "#a8a8a8",
+        "align": "bottom"
+      },
+      "cover": {
+        "file": "art/commander-keen-1-cover.png",
+        "sha256": "87db65700a41e58d88d7fe6b81204b4b9ca82dac6ba098036859e12189b4e1eb"
+      },
+      "wide": {
+        "file": "art/commander-keen-1-wide.png",
+        "sha256": "c67abfdcf59b998ce7eb7926ea5f57f0b71789c4f68c13e5a3547bc07a41f5c2"
+      }
+    },
+    {
+      "id": "bio-menace",
+      "title": "Bio Menace",
+      "kind": "dos",
+      "exe": "BMENACE1.EXE",
+      "sha256": [
+        "b91ed9c1e8a7a47cff209401f50aa7bc2eca9b42738d7f6aa5e6b55ed35fae7a"
+      ],
+      "wide": {
+        "file": "art/bio-menace-wide.png",
+        "sha256": "78e76e4c3edb981ccce2c0d2df72d575dbcc701e8c7e8843b21d60c998d82143"
+      }
+    },
+    {
+      "id": "bio-menace-2",
+      "title": "Bio Menace 2",
+      "kind": "dos",
+      "exe": "BMENACE2.EXE",
+      "sha256": [
+        "d2d7fa1b005bf8d91e8ce179372062f0e81402ade6f82c391b3364b748c09bc2"
+      ]
+    },
+    {
+      "id": "bio-menace-3",
+      "title": "Bio Menace 3",
+      "kind": "dos",
+      "exe": "BMENACE3.EXE",
+      "sha256": [
+        "96a20e30a72fbaccfe796966ea2be562c4d89069ec3e5febff8a499a84f6e851"
+      ]
+    },
+    {
+      "id": "chess",
+      "title": "Chess",
+      "kind": "win3x",
+      "exe": "CHESS.EXE",
+      "sha256": [
+        "061602941ddbda37f79723cef0e0778d3682091bbbcc8c2ce9f7f322b1a30944"
+      ]
+    },
+    {
+      "id": "chip-s-challenge",
+      "title": "Chip's Challenge",
+      "kind": "win3x",
+      "exe": "CHIPS.EXE",
+      "sha256": [
+        "8e26acd67cf120bd5b512de4b4e78b80aca1579413cd04f3b2b68909a375866c"
+      ],
+      "cover": {
+        "file": "art/chip-s-challenge-cover.png",
+        "sha256": "a963797d9c900147c8e5ec814d9c9bf3424ebc4a6a08183014244d5cc13de606"
+      },
+      "wide": {
+        "file": "art/chip-s-challenge-wide.png",
+        "sha256": "df45ff3f1b2c628f7e54e5c808bf9c7fc83db14a5caf637b452f335b7feb75e3"
+      }
+    },
+    {
+      "id": "commander-keen-2",
+      "title": "Commander Keen 2",
+      "kind": "dos",
+      "exe": "KEEN2.EXE",
+      "sha256": [
+        "190439a2426f667b4d4f70277d80bc7e9edd93c2e6173db2cc64ee4f720936c0"
+      ]
+    },
+    {
+      "id": "commander-keen-3",
+      "title": "Commander Keen 3",
+      "kind": "dos",
+      "exe": "KEEN3.EXE",
+      "sha256": [
+        "4345f5e01af742685686728c0bebd140673e64caf0a32d946016f1923f714324"
+      ]
+    },
+    {
+      "id": "commander-keen-4",
+      "title": "Commander Keen 4",
+      "kind": "dos",
+      "exe": "KEEN4E.EXE",
+      "sha256": [
+        "d52e739f1e400a120ad997ff68ba1e76a3211eed21b9196f0e06254d51d87d1c"
+      ]
+    },
+    {
+      "id": "commander-keen-5",
+      "title": "Commander Keen 5",
+      "kind": "dos",
+      "exe": "KEEN5E.EXE",
+      "sha256": [
+        "e4d571144f528d3c032cd619f3c36176f590aa9e376083a31e3d188b0403e4e2"
+      ]
+    },
+    {
+      "id": "commander-keen-6",
+      "title": "Commander Keen 6",
+      "kind": "dos",
+      "exe": "KEEN6.EXE",
+      "sha256": [
+        "d599f678649ba06955ebd3fbb3c27a0f9a8d2e8f30ccdd4480b9763e9d3fb939"
+      ]
+    },
+    {
+      "id": "doom95",
+      "title": "Doom95",
+      "kind": "windows",
+      "exe": "Doom95.exe",
+      "sha256": [
+        "209aaa8f56e982ad21cad48d853e6a926900062f8f46757c649ccc7e2249dec8"
+      ]
+    },
+    {
+      "id": "elastomania",
+      "title": "Elastomania",
+      "kind": "windows",
+      "exe": "Elma.exe",
+      "sha256": [
+        "e9a879c0c171e6f61c2a725ecd7d048c8613e3b907ae29365be0cfbe4e167c45"
+      ]
+    },
+    {
+      "id": "jazz-jackrabbit",
+      "title": "Jazz Jackrabbit",
+      "kind": "win3x",
+      "exe": "JAZZ.EXE",
+      "sha256": [
+        "5318de18bb0869060dd14454e616dfd151055f9755eec77dbe4504e8cbbb5224"
+      ]
+    },
+    {
+      "id": "jezzball",
+      "title": "Jezzball",
+      "kind": "win3x",
+      "exe": "JEZZBALL.EXE",
+      "sha256": [
+        "0450d0559fa5957d813bdd7be1f71122bf23047869b610802386320f109cb705"
+      ]
+    },
+    {
+      "id": "joshua",
+      "title": "Joshua",
+      "kind": "dos",
+      "exe": "JOSHUA.EXE",
+      "sha256": [
+        "27090f137b268a9a7a590268cb8356057cba0212fe32581a6e09a8bb8836d427"
+      ]
+    },
+    {
+      "id": "keen-dreams",
+      "title": "Keen Dreams",
+      "kind": "dos",
+      "exe": "KDREAMS.EXE",
+      "sha256": [
+        "24aa36f8ff00a728d474441884174677ef12360d179bfe9b8cdac01d874799ab"
+      ]
+    },
+    {
+      "id": "kye",
+      "title": "Kye",
+      "kind": "win3x",
+      "exe": "KYE.EXE",
+      "sha256": [
+        "ea31eae4ad8b16dd70f07559db012a96be5505efd2c2fb6ffc722422479f2d8f"
+      ]
+    },
+    {
+      "id": "maxwell-s-maniac",
+      "title": "Maxwell's Maniac",
+      "kind": "win3x",
+      "exe": "MAXWELL.EXE",
+      "sha256": [
+        "fb6d0cd543214d25dea24c143b290510ec05f5c6ff80da549f9090cd6e62b793"
+      ]
+    },
+    {
+      "id": "media-player",
+      "title": "Media Player",
+      "kind": "win3x",
+      "exe": "MPLAYER.EXE",
+      "sha256": [
+        "a9b821cde9eabf72d50e4a730c64e5793c06d55274d9c4c5a0b7c604a30b207a"
+      ]
+    },
+    {
+      "id": "microsoft-calculator",
+      "title": "Microsoft Calculator",
+      "kind": "win3x",
+      "exe": "CALC.EXE",
+      "sha256": [
+        "09b5e717589598b9df943a690a78b5f5f0a586468cf08beb8ced58623c49bcc7"
+      ]
+    },
+    {
+      "id": "microsoft-solitaire",
+      "title": "Microsoft Solitaire",
+      "kind": "win3x",
+      "exe": "SOL.EXE",
+      "sha256": [
+        "68b196c6fd496bac0e2f30f162ee0b4b4d6eb5bfec1af086c8ea759222211f31"
+      ]
+    },
+    {
+      "id": "minesweeper-v3-0a",
+      "title": "Minesweeper v3.0a",
+      "kind": "win3x",
+      "exe": "WINMINE.EXE",
+      "sha256": [
+        "633c1328922b4092351e0019b1ba1c6d56c0f0fea83824cc8b7e2e731b15e80b"
+      ]
+    },
+    {
+      "id": "monster-bash",
+      "title": "Monster Bash",
+      "kind": "dos",
+      "exe": "BASH1.EXE",
+      "sha256": [
+        "88e528b109aa275ddc755c996f62d33a45411ac0fc76c3ab2ca747e3af1e4ad8"
+      ]
+    },
+    {
+      "id": "notepad",
+      "title": "Notepad",
+      "kind": "win3x",
+      "exe": "NOTEPAD.EXE",
+      "sha256": [
+        "250a4a99fa40e775121d3e5b30f2a9ec7f2be48748efb2937a1d16e5e79e8de3"
+      ]
+    },
+    {
+      "id": "one-must-fall-2097",
+      "title": "One Must Fall 2097",
+      "kind": "dos",
+      "exe": "OMF.EXE",
+      "sha256": [
+        "aae51ed53e72328c8cf6870d49ecf0a248c148b7c9d47eed550324cd1b7e8be1"
+      ]
+    },
+    {
+      "id": "pc-paintbrush",
+      "title": "PC Paintbrush+",
+      "kind": "win3x",
+      "exe": "PBRUSH.EXE",
+      "sha256": [
+        "425a5c38bd24fcb2733304579ba8d9880c9c0d1194a95b3783568d262b974ca8"
+      ]
+    },
+    {
+      "id": "pipe-dream",
+      "title": "Pipe Dream",
+      "kind": "win3x",
+      "exe": "PIPE.EXE",
+      "sha256": [
+        "877698244e2d9ecad690d9311a04eb40286f8f3cf20cc3b7d457a685c976a597"
+      ]
+    },
+    {
+      "id": "rodent-s-revenge",
+      "title": "Rodent's Revenge",
+      "kind": "win3x",
+      "exe": "RODENT.EXE",
+      "sha256": [
+        "57b693794b83738353a3e561fb54cfb621b443a2f6375bd6814e5db06dbc6fae"
+      ]
+    },
+    {
+      "id": "ski-free",
+      "title": "Ski Free",
+      "kind": "win3x",
+      "exe": "SKI.EXE",
+      "sha256": [
+        "0b97b99fcf34af5f5d624080417c79c7d36ae11351a7870ce6e0a476f03515c2"
+      ],
+      "options": {
+        "zoom": 2.0
+      }
+    },
+    {
+      "id": "skyroads",
+      "title": "Skyroads",
+      "kind": "dos",
+      "exe": "skyroads.exe",
+      "sha256": [
+        "ce1b1ec1688eb853b6fbb11614793d8c4bef563b0d31e5cbd76cd1801832ec0f"
+      ]
+    },
+    {
+      "id": "stunts",
+      "title": "Stunts",
+      "kind": "dos",
+      "exe": "STUNTS.COM",
+      "sha256": [
+        "33f0486ec177f1caff15f53262f2e7bd988ffa7638a6e9987b221f5146969347"
+      ]
+    },
+    {
+      "id": "taipei",
+      "title": "Taipei",
+      "kind": "win3x",
+      "exe": "TP.EXE",
+      "sha256": [
+        "73b125f299c4dfc9b7d73b45e7a77e322726f6cadb46740de1bf6d186666a22c"
+      ]
+    },
+    {
+      "id": "tetravex",
+      "title": "TetraVex",
+      "kind": "win3x",
+      "exe": "TETRAVEX.EXE",
+      "sha256": [
+        "efe4832fe1c350cf95ad0c292b01807b7ab2d4b66db3030352b179be586c26e1"
+      ]
+    },
+    {
+      "id": "tetris",
+      "title": "Tetris",
+      "kind": "win3x",
+      "exe": "TETRIS.EXE",
+      "sha256": [
+        "7f240d18e2c52cea58c14cfc83fb4fdc176cfb77c3827e671c705d0146848e2b"
+      ]
+    },
+    {
+      "id": "tripeaks",
+      "title": "TriPeaks",
+      "kind": "win3x",
+      "exe": "TRIPEAKS.EXE",
+      "sha256": [
+        "2a456cd2149b900958a8a9e8f4babc8eb97714218318d36adccebe417a2c7b67"
+      ]
+    },
+    {
+      "id": "tuts-tomb",
+      "title": "Tuts Tomb",
+      "kind": "win3x",
+      "exe": "TUTSTOMB.EXE",
+      "sha256": [
+        "d02dd9ce2e6bbead9e9464691b6db08c20a4158b09b93be5a414606f9d1476e8"
+      ]
+    },
+    {
+      "id": "tyrian",
+      "title": "Tyrian",
+      "kind": "dos",
+      "exe": "TYRIAN.EXE",
+      "sha256": [
+        "a7e3075d5b18b917b12478515e60e36c380bae9117515baf12ede48389e46174"
+      ]
+    },
+    {
+      "id": "warcraft-2",
+      "title": "Warcraft 2",
+      "kind": "dos",
+      "exe": "war2.exe",
+      "sha256": [
+        "6fecd8120fc4299d70b80b72ff82da963f5643259b8ba2bdc310e026a10b3625"
+      ]
+    }
+  ]
+}
