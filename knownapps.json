@@ -405,6 +405,17 @@
       ]
     },
     {
+      "id": "microsoft-mahjong",
+      "title": "Microsoft Mahjong",
+      "kind": "store",
+      "package": [
+        "Microsoft.MicrosoftMahjong"
+      ],
+      "options": {
+        "block_ads": true
+      }
+    },
+    {
       "id": "wp-angry-birds-classic",
       "title": "Angry Birds",
       "kind": "store",
