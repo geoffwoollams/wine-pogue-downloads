@@ -502,7 +502,7 @@
       ],
       "notes": [
         {
-          "text": "Offline it stays on a spinner on its title screen for now.",
+          "text": "It crashes when a contraption breaks apart (on the menu after about a minute, too).",
           "level": "warning"
         }
       ]
@@ -564,10 +564,7 @@
         "WindowsPhone.MiniMotorRacing.b348d5ce"
       ],
       "notes": [
-        {
-          "text": "It sometimes stays on its first \"Loading\" screen: start it again.",
-          "level": "warning"
-        }
+        "Steering isn't tested yet."
       ]
     },
     {
