@@ -76,7 +76,10 @@
       "exe": "CHESS.EXE",
       "sha256": [
         "061602941ddbda37f79723cef0e0778d3682091bbbcc8c2ce9f7f322b1a30944"
-      ]
+      ],
+      "options": {
+        "zoom": 1.75
+      }
     },
     {
       "id": "chip-s-challenge",
@@ -210,7 +213,10 @@
       "exe": "MAXWELL.EXE",
       "sha256": [
         "fb6d0cd543214d25dea24c143b290510ec05f5c6ff80da549f9090cd6e62b793"
-      ]
+      ],
+      "options": {
+        "zoom": 2.0
+      }
     },
     {
       "id": "media-player",
