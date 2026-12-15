@@ -394,6 +394,239 @@
       "sha256": [
         "6fecd8120fc4299d70b80b72ff82da963f5643259b8ba2bdc310e026a10b3625"
       ]
+    },
+    {
+      "id": "wp-angry-birds-classic",
+      "title": "Angry Birds",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.AngryBirds.9168c4f3"
+      ]
+    },
+    {
+      "id": "wp-angry-birds-seasons",
+      "title": "Angry Birds Seasons",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.AngryBirds.08c71378"
+      ]
+    },
+    {
+      "id": "wp-angry-birds-space",
+      "title": "Angry Birds Space",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.AngryBirds.2e36df2b"
+      ]
+    },
+    {
+      "id": "wp-angry-birds-star-wars-2",
+      "title": "Angry Birds Star Wars II",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.AngryBirds.5026b325"
+      ]
+    },
+    {
+      "id": "wp-angry-birds-go",
+      "title": "Angry Birds Go!",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.AngryBirdsGo.98fbba41"
+      ],
+      "notes": [
+        {
+          "text": "Stops at \"Installing Update\" (or \"Download Failed\" offline): the game's servers are gone.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "wp-angry-birds-rio",
+      "title": "Angry Birds Rio",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.AngryBirds.fd3be6a3"
+      ],
+      "notes": [
+        {
+          "text": "Doesn't start yet: it needs old Windows CE ARM code that doesn't run here.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "wp-halo-spartan-strike",
+      "title": "Halo: Spartan Strike",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.HaloSpartanStrike.8590b06f"
+      ],
+      "notes": [
+        "Its on-screen sticks need two fingers: play it with a touch screen."
+      ]
+    },
+    {
+      "id": "wp-ac-pirates",
+      "title": "Assassin's Creed Pirates",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.ACPirates.40ae56ef"
+      ],
+      "notes": [
+        {
+          "text": "The screen stays black for now.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "wp-assassins-creed",
+      "title": "Assassin's Creed",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.AssassinsCreed.0"
+      ]
+    },
+    {
+      "id": "wp-asphalt-5",
+      "title": "Asphalt 5",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.Asphalt5.97e360f9"
+      ],
+      "notes": [
+        "Steer by tilting: the arrow keys, a controller's left stick or its gyro."
+      ]
+    },
+    {
+      "id": "wp-bad-piggies",
+      "title": "Bad Piggies",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.BadPiggies.9ccfb504"
+      ],
+      "notes": [
+        {
+          "text": "Offline it stays on a spinner on its title screen for now.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "wp-cut-the-rope",
+      "title": "Cut the Rope",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.CutTheRope.4c0cf9f4"
+      ],
+      "notes": [
+        "Swipe with the mouse to cut the rope."
+      ]
+    },
+    {
+      "id": "wp-cut-the-rope-experiments",
+      "title": "Cut the Rope: Experiments",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.CutTheRopeExp.d9f1608e"
+      ],
+      "notes": [
+        "Swipe with the mouse to cut the rope."
+      ]
+    },
+    {
+      "id": "wp-descent",
+      "title": "Descent",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.Descent.03affdae"
+      ]
+    },
+    {
+      "id": "wp-earthworm-jim",
+      "title": "Earthworm Jim",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.EarthwormJim.0"
+      ]
+    },
+    {
+      "id": "wp-hitman-go",
+      "title": "Hitman GO",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.HitmanGO.f00e8788"
+      ],
+      "notes": [
+        "Drag Agent 47 along the lines with the mouse."
+      ]
+    },
+    {
+      "id": "wp-mini-motor-racing",
+      "title": "Mini Motor Racing",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.MiniMotorRacing.b348d5ce"
+      ],
+      "notes": [
+        {
+          "text": "It sometimes stays on its first \"Loading\" screen: start it again.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "wp-monopoly",
+      "title": "MONOPOLY",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.MONOPOLY.ba6a61af"
+      ]
+    },
+    {
+      "id": "wp-pac-man",
+      "title": "PAC-MAN",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.PACMAN.cc34c74c"
+      ],
+      "notes": [
+        "Swipe with the mouse to steer."
+      ]
+    },
+    {
+      "id": "wp-plants-vs-zombies",
+      "title": "Plants vs. Zombies",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.PlantsvsZombies.706f822a"
+      ],
+      "notes": [
+        "When it asks whether to run under a locked screen, press Enter for Yes."
+      ]
+    },
+    {
+      "id": "wp-subway-surfers",
+      "title": "Subway Surfers",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.SubwaySurfers.bedff828"
+      ],
+      "notes": [
+        "After loading it waits for a tap. Swipe with the mouse to move."
+      ]
+    },
+    {
+      "id": "wp-temple-run",
+      "title": "Temple Run",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.TempleRun.1a7cb5f8"
+      ],
+      "notes": [
+        "Swipe with the mouse to turn and jump."
+      ]
     }
   ]
 }
