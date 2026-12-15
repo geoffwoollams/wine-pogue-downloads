@@ -460,8 +460,11 @@
         "WindowsPhone.HaloSpartanStrike.8590b06f"
       ],
       "notes": [
-        "Its on-screen sticks need two fingers: play it with a touch screen."
-      ]
+        "Its on-screen sticks need two thumbs: play it with a controller (the sticks; press both sticks in to start a mission), the keyboard (W A S D and the arrow keys; hold E and Shift to start a mission) or a touch screen. The mouse only reaches the menus."
+      ],
+      "options": {
+        "env": "WINE_UWP_TOUCH_STICKS=1"
+      }
     },
     {
       "id": "wp-ac-pirates",
