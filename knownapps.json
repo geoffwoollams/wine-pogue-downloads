@@ -449,10 +449,7 @@
         "WindowsPhone.AngryBirds.fd3be6a3"
       ],
       "notes": [
-        {
-          "text": "Doesn't start yet: it needs old Windows CE ARM code that doesn't run here.",
-          "level": "warning"
-        }
+        "Drag a bird back from the slingshot with the mouse and let go to sling it."
       ]
     },
     {
