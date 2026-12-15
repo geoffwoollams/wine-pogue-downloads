@@ -474,10 +474,7 @@
         "WindowsPhone.ACPirates.40ae56ef"
       ],
       "notes": [
-        {
-          "text": "The screen stays black for now.",
-          "level": "warning"
-        }
+        "Click to move the story on; the sailing itself isn't tested yet."
       ]
     },
     {
