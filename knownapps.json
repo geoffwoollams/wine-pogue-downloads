@@ -195,7 +195,10 @@
       "exe": "KDREAMS.EXE",
       "sha256": [
         "24aa36f8ff00a728d474441884174677ef12360d179bfe9b8cdac01d874799ab"
-      ]
+      ],
+      "options": {
+        "args": "/DETOUR"
+      }
     },
     {
       "id": "kye",
