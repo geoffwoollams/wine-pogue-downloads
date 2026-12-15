@@ -338,7 +338,8 @@
       "kind": "dos",
       "exe": "STUNTS.COM",
       "sha256": [
-        "33f0486ec177f1caff15f53262f2e7bd988ffa7638a6e9987b221f5146969347"
+        "33f0486ec177f1caff15f53262f2e7bd988ffa7638a6e9987b221f5146969347",
+        "15d4200c06459e263e2734d5715b067fa95a5bdaa3bab603582c728d6b12cb28"
       ]
     },
     {
