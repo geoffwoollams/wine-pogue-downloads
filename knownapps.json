@@ -84,6 +84,10 @@
       ],
       "releases": {
         "6f09c7b056d3d6c00bcf91f477781c05b9a927f8ceb80849099f1e814cf2d932": "bmenace2.exe (89245 bytes)"
+      },
+      "icon": {
+        "file": "art/bio-menace-2.png",
+        "sha256": "3511e799951189607ea8905730861c8ea153d528d97fa5fcbf4a80681667335c"
       }
     },
     {
@@ -97,6 +101,10 @@
       ],
       "releases": {
         "d146bb5b5b002d47994375dbdd298feeb5ce36e4cf1fc9d72a3810b2f36cc952": "bmenace3.exe (89062 bytes)"
+      },
+      "icon": {
+        "file": "art/bio-menace-3.png",
+        "sha256": "3511e799951189607ea8905730861c8ea153d528d97fa5fcbf4a80681667335c"
       }
     },
     {
@@ -5829,6 +5837,10 @@
       ],
       "releases": {
         "bb994ac59757a800c5fffc5aed11ff8799d7f8a9f9620c71a850fe3bf68cefdb": "bmenace2.exe (236224 bytes)"
+      },
+      "icon": {
+        "file": "art/bio-menace-compilation.png",
+        "sha256": "3511e799951189607ea8905730861c8ea153d528d97fa5fcbf4a80681667335c"
       }
     },
     {
