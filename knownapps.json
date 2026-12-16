@@ -38362,6 +38362,19 @@
       "releases": {
         "e1e5f675d6298a38d173ca78b926b0728585df48eeb1e168838fdc72844090af": "zyll.com (61472 bytes)"
       }
+    },
+    {
+      "id": "super-mario-brothers",
+      "title": "Super Mario Brothers",
+      "kind": "dos",
+      "exe": "smb.exe",
+      "sha256": [
+        "e58adb73373c214a0f4ae1f98fb7dde655095c338cb4121db3bd4abde6049db3"
+      ],
+      "icon": {
+        "file": "art/super-mario-brothers.png",
+        "sha256": "28cd8844b23ba611471717108ca18b982c7abf94b855a8481f9ee15c2418586e"
+      }
     }
   ]
 }
