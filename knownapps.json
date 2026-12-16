@@ -38397,7 +38397,8 @@
         "438109eb679fc3f7d8e3793b95e220ee6b81e33132bd76e191f4e407b04bc1f4"
       ],
       "options": {
-        "winver": "win95"
+        "winver": "win95",
+        "colors256": true
       },
       "icon": {
         "file": "art/myst.png",
