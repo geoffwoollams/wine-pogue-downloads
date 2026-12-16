@@ -38387,6 +38387,30 @@
         "file": "art/super-mario-brothers.png",
         "sha256": "28cd8844b23ba611471717108ca18b982c7abf94b855a8481f9ee15c2418586e"
       }
+    },
+    {
+      "id": "myst",
+      "title": "Myst",
+      "kind": "windows",
+      "exe": "myst32.exe",
+      "sha256": [
+        "438109eb679fc3f7d8e3793b95e220ee6b81e33132bd76e191f4e407b04bc1f4"
+      ],
+      "options": {
+        "winver": "win95"
+      },
+      "icon": {
+        "file": "art/myst.png",
+        "sha256": "618743df123047eff318b81cf1b74786d2f84972468631345a20869f4c91fcdc"
+      },
+      "cover": {
+        "file": "art/myst-cover.jpg",
+        "sha256": "81dfb25ef8be11e29f9d44b1c5f265f39931e50acbf4427489dd9d3d84e6994b"
+      },
+      "wide": {
+        "file": "art/myst-wide.jpg",
+        "sha256": "c409b07686b20b8adf78de7d115783dfc3d091d50a1787a7ab2c1477c6b8d8da"
+      }
     }
   ]
 }
