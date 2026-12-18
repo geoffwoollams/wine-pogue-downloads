@@ -341,12 +341,26 @@
     },
     {
       "id": "joshua",
-      "title": "Joshua",
+      "title": "Joshua and the Battle of Jericho",
       "kind": "dos",
       "exe": "JOSHUA.EXE",
       "sha256": [
         "27090f137b268a9a7a590268cb8356057cba0212fe32581a6e09a8bb8836d427"
-      ]
+      ],
+      "icon": {
+        "file": "art/joshua.png",
+        "sha256": "f4a8db629b9fa800f729853400ef5da28579aa0dedcd14c7076b7cdad339d304",
+        "background": "#8c4447"
+      },
+      "cover": {
+        "file": "art/joshua-cover.png",
+        "sha256": "f4a8db629b9fa800f729853400ef5da28579aa0dedcd14c7076b7cdad339d304"
+      },
+      "wide": {
+        "file": "art/joshua-wide.png",
+        "sha256": "f4a8db629b9fa800f729853400ef5da28579aa0dedcd14c7076b7cdad339d304",
+        "background": "#8c4447"
+      }
     },
     {
       "id": "keen-dreams",
@@ -38396,10 +38410,6 @@
       "sha256": [
         "438109eb679fc3f7d8e3793b95e220ee6b81e33132bd76e191f4e407b04bc1f4"
       ],
-      "options": {
-        "winver": "win95",
-        "colors256": true
-      },
       "icon": {
         "file": "art/myst.png",
         "sha256": "618743df123047eff318b81cf1b74786d2f84972468631345a20869f4c91fcdc"
@@ -38411,6 +38421,10 @@
       "wide": {
         "file": "art/myst-wide.jpg",
         "sha256": "c409b07686b20b8adf78de7d115783dfc3d091d50a1787a7ab2c1477c6b8d8da"
+      },
+      "options": {
+        "winver": "win95",
+        "colors256": true
       }
     }
   ]
